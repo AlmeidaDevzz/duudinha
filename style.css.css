@@ -1,0 +1,39 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #02030a;
+}
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;                 /* o toque não rola nem dá zoom na página */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+#mensagem {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  box-sizing: border-box;
+  text-align: center;
+  white-space: pre-line;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(22px, 6vw, 46px);
+  line-height: 1.4;
+  color: #d6e4ff;
+  text-shadow: 0 0 12px rgba(80, 140, 255, 0.9);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 3s ease;
+}
+#mensagem.visivel { opacity: 1; }
